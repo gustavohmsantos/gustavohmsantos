@@ -11,6 +11,4 @@ Desde 2022, desenvolvo e mantenho sistemas corporativos. Na Distrinox, criei end
 
 ## Estudos
 
-Curso Engenharia de Software na UNAERP e estudo testes automatizados com xUnit, Docker e MongoDB.
-
-Os repositórios de estudo em C# foram desenvolvidos com apoio de cursos e tutoriais. Entre eles estão [pedidos-api](https://github.com/gustavohmsantos/pedidos-api), sobre relacionamentos entre clientes, pedidos e produtos, e [identity-auth](https://github.com/gustavohmsantos/identity-auth), sobre autenticação com JWT e autorização por políticas no ASP.NET Core.
+Curso Engenharia de Software na UNAERP e aprofundo meus conhecimentos em testes automatizados com xUnit, Docker e MongoDB.
