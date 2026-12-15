@@ -9,6 +9,6 @@ Desde 2022, desenvolvo e mantenho sistemas corporativos. Na Distrinox, criei end
 - **Backend** — C#, .NET, ASP.NET Web Forms, APIs REST e Entity Framework.
 - **Dados** — SQL Server e Oracle PL/SQL, com modelagem de tabelas e índices, procedures, funções e triggers.
 
-## Estudos
+## Desenvolvimento profissional
 
-Curso Engenharia de Software na UNAERP e aprofundo meus conhecimentos em testes automatizados com xUnit, Docker e MongoDB.
+Curso Engenharia de Software na UNAERP e busco aprofundar meus conhecimentos em arquitetura de software, testes automatizados, sistemas distribuídos e computação em nuvem.
